@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINAL IA MULTIMODAL</title>
+    
+    <!-- Asegúrate de que el archivo style.css esté dentro de la carpeta public -->
+    <link rel="stylesheet" href="/style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/tokyo-night-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+    <div class="terminal">
+        <div class="header">NEURAL INTERFACE // PROJECT 12 // STATUS: ONLINE</div>
+        
+        <div id="chat-history">
+            <div class="msg ai">>_ SISTEMA INICIALIZADO.</div>
+        </div>
+
+        <div id="loading" class="loading hidden">[PROCESANDO_DATOS...]</div>
+
+        <div class="input-area">
+            <button class="btn btn-img" onclick="document.getElementById('file-input').click()" aria-label="Adjuntar imagen">[IMG]</button>
+            <input type="file" id="file-input" accept="image/*" class="hidden" onchange="updateInfo()">
+            
+            <input type="text" id="user-input" aria-label="Entrada de texto" placeholder="Ingrese comando..." autocomplete="off">
+            
+            <button class="btn btn-send" onclick="send()" aria-label="Enviar">[SEND]</button>
+            <span id="file-name"></span>
+        </div>
+    </div>
+    <script src="/main.js"></script>
+</body>
+</html>
